@@ -1,7 +1,19 @@
 # Google Oauth2
 ```
-https://people.googleapis.com/v1/people/me?personFields=names,emailAddresses
+https://www.googleapis.com/oauth2/v2/userinfo
 
+{
+  "id": "102504136941114510578",
+  "email": "fanda.vacek@gmail.com",
+  "verified_email": true,
+  "name": "Fanda Vacek",
+  "given_name": "Fanda",
+  "family_name": "Vacek",
+  "picture": "https://lh3.googleusercontent.com/a/ACg8ocIzft0KmSDPqEBXFasDexEzzOHkbWH9MuYcdUQofGhrlhKU_JN2=s96-c"
+}
+```
+```
+https://people.googleapis.com/v1/people/me?personFields=names,emailAddresses
 
 {
   "resourceName": "people/102504136941114510578",
